@@ -1,16 +1,26 @@
-## Hi there 👋
+<h1 align="center">Merhaba 👋, Ben Mert Ali</h1>
+<h3 align="center">Matematik ve Bilgisayar Bilimleri Öğrencisi • Siber Güvenlik </h3>
 
-<!--
-**mertalibenli/mertalibenli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 Hakkımda
+- 🎓 İstanbul Kültür Üniversitesi'nde Matematik ve Bilgisayar Bilimleri öğrencisiyim  
+- 💻 Siber Güvenlik üzerine yoğunlaşıyorum    
+- 🎯 Hedefim: Profesyonel bir Siber Güvenlik Uzmanı olmak  
+- 📚 Sürekli olarak yeni projelerle kendimi geliştiriyorum
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+## 🛠️ Yetenekler
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=kali,windows,py,vscode,github" />
+</p>
+
+---
+
+## 📫 Bana Ulaş
+- 💼 LinkedIn: (www.linkedin.com/in/mert-ali-benli)  
+- 📧 E-posta: **(mertalibenli7@gmail.com)**
+
+---
+
+⭐️ *Çalışmalarımı beğendiysen projelerimi yıldızlayabilirsin!*
